@@ -887,50 +887,6 @@ So:
 Unary operator  → works on one operand
 Binary operator → works on two operands
 ```
-
----
-
-# Quick Revision
-
-```python
-# Arithmetic Operators
-print(10 + 5)
-print(10 - 5)
-print(10 * 5)
-print(10 / 5)
-print(10 // 3)
-print(10 % 3)
-print(2 ** 3)
-
-# Assignment Operators
-num = 10
-num += 5
-num -= 2
-num *= 2
-num /= 2
-num //= 2
-num %= 2
-num **= 2
-
-# Relational Operators
-print(10 == 10)
-print(10 != 5)
-print(10 > 5)
-print(5 < 10)
-print(10 >= 10)
-print(5 <= 10)
-
-# Logical Operators
-print(True and True)
-print(True or False)
-print(not True)
-
-# Unary Operators
-num = 10
-print(+num)
-print(-num)
-```
-
 ---
 
 # Important Points
@@ -955,9 +911,3 @@ print(-num)
   * `==` → Comparison
 
 ---
-
-# Summary
-
-Operators are an important part of Python because they allow us to perform calculations, assign and update values, compare values, combine conditions, and work with the sign of a value.
-
-The main operators covered in this topic are **Arithmetic, Assignment, Relational, Logical, and Unary operators**.
