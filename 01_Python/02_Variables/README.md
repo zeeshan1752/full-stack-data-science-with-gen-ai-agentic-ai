@@ -1103,9 +1103,3 @@ Here:
 * Variables and functions are different concepts.
 
 ---
-* Local and global variables
-* Difference between a variable and a function
-* Common mistakes with variables
-* Best practices for naming variables
-
----
